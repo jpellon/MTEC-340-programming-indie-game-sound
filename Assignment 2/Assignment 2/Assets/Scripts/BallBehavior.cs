@@ -1,7 +1,5 @@
 using UnityEngine;
 
-using UnityEngine;
-
 public class BallBehavior : MonoBehaviour
 {
     public float LaunchForce = 5.0f;

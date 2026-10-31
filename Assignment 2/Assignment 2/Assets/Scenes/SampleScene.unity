@@ -219,7 +219,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0.04493475, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -310,6 +310,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.b
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.g
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6320754
+      objectReference: {fileID: 0}
     - target: {fileID: 3758484809607423923, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_Name
       value: Brick (4)
@@ -320,7 +332,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.21
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.z
@@ -367,17 +379,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.b
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.g
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6320754
+      objectReference: {fileID: 0}
     - target: {fileID: 3758484809607423923, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_Name
       value: Brick (7)
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.45
+      value: -3.42
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.19
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.z
@@ -424,6 +448,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.b
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.g
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6320754
+      objectReference: {fileID: 0}
     - target: {fileID: 3758484809607423923, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_Name
       value: Brick (8)
@@ -434,7 +470,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.2894282
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.z
@@ -576,63 +612,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
---- !u!1001 &448293278
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 4036104635264083146, guid: c94155ef11b3944caab1cb1bf4dba578, type: 3}
-      propertyPath: m_Name
-      value: Ball
-      objectReference: {fileID: 0}
-    - target: {fileID: 4986754064515525144, guid: c94155ef11b3944caab1cb1bf4dba578, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -1.1254781
-      objectReference: {fileID: 0}
-    - target: {fileID: 4986754064515525144, guid: c94155ef11b3944caab1cb1bf4dba578, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.46122783
-      objectReference: {fileID: 0}
-    - target: {fileID: 4986754064515525144, guid: c94155ef11b3944caab1cb1bf4dba578, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4986754064515525144, guid: c94155ef11b3944caab1cb1bf4dba578, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.999962
-      objectReference: {fileID: 0}
-    - target: {fileID: 4986754064515525144, guid: c94155ef11b3944caab1cb1bf4dba578, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4986754064515525144, guid: c94155ef11b3944caab1cb1bf4dba578, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4986754064515525144, guid: c94155ef11b3944caab1cb1bf4dba578, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0.008726558
-      objectReference: {fileID: 0}
-    - target: {fileID: 4986754064515525144, guid: c94155ef11b3944caab1cb1bf4dba578, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4986754064515525144, guid: c94155ef11b3944caab1cb1bf4dba578, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4986754064515525144, guid: c94155ef11b3944caab1cb1bf4dba578, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 1
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: c94155ef11b3944caab1cb1bf4dba578, type: 3}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -778,17 +757,37 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.b
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.g
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6320754
+      objectReference: {fileID: 0}
     - target: {fileID: 3758484809607423923, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_Name
       value: Brick (3)
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2.845964
+      objectReference: {fileID: 0}
+    - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.85240823
+      objectReference: {fileID: 0}
+    - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.07
+      value: 2.0786
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.16
+      value: 3.9243
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.z
@@ -796,7 +795,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.99998933
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalRotation.x
@@ -804,11 +803,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.004619341
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -820,7 +819,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: -0.529
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -943,6 +942,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.b
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.g
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6320754
+      objectReference: {fileID: 0}
     - target: {fileID: 3758484809607423923, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_Name
       value: Brick (1)
@@ -953,7 +964,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.1992307
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1137,6 +1148,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.b
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.g
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6320754
+      objectReference: {fileID: 0}
     - target: {fileID: 3758484809607423923, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_Name
       value: Brick (10)
@@ -1147,7 +1170,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.19
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1254,7 +1277,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1273,8 +1296,8 @@ Transform:
   m_GameObject: {fileID: 893555901}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 4.76, z: 1}
-  m_LocalScale: {x: 17, y: 0.2, z: 1}
+  m_LocalPosition: {x: 0.02, y: 4.4785, z: 1}
+  m_LocalScale: {x: 15.152509, y: 0.24312131, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1333,9 +1356,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.b
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.g
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6320754
+      objectReference: {fileID: 0}
     - target: {fileID: 3758484809607423923, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_Name
       value: Brick (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2.8
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1343,7 +1382,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.16
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1390,17 +1429,37 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.b
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.g
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6320754
+      objectReference: {fileID: 0}
     - target: {fileID: 3758484809607423923, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_Name
       value: Brick (11)
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2.76696
+      objectReference: {fileID: 0}
+    - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 6.11
+      value: 6.0135
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.14
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1447,17 +1506,37 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.b
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.g
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6320754
+      objectReference: {fileID: 0}
     - target: {fileID: 3758484809607423923, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_Name
       value: Brick (2)
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2.845964
+      objectReference: {fileID: 0}
+    - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.8524
+      objectReference: {fileID: 0}
+    - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.59
+      value: -0.587
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.2
+      value: 3.9243
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1564,7 +1643,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.03773582, g: 0.03720182, b: 0.03720182, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1582,9 +1661,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1384092740}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.5, y: 0, z: 1}
-  m_LocalScale: {x: 0.2, y: 10, z: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -7.51, y: -0.1976, z: 1}
+  m_LocalScale: {x: 0.17996185, y: 9.604424, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1722,6 +1801,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.b
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.g
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6320754
+      objectReference: {fileID: 0}
     - target: {fileID: 3758484809607423923, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_Name
       value: Brick (6)
@@ -1732,7 +1823,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.2383165
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1779,17 +1870,37 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.b
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.g
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6320754
+      objectReference: {fileID: 0}
     - target: {fileID: 3758484809607423923, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_Name
       value: Brick (9)
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2.89112
+      objectReference: {fileID: 0}
+    - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.051
+      objectReference: {fileID: 0}
+    - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.71
+      value: 1.7355
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.24
+      value: 3.0255
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1896,7 +2007,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.03773582, g: 0.03755782, b: 0.03755782, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1915,8 +2026,8 @@ Transform:
   m_GameObject: {fileID: 1766151693}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 7.5, y: 0, z: 1}
-  m_LocalScale: {x: 0.2, y: 10, z: 1}
+  m_LocalPosition: {x: 7.4986, y: -0.1999, z: 1}
+  m_LocalScale: {x: 0.19703111, y: 9.599124, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -2038,13 +2149,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2088633599}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.24, y: -0.78, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0.008726558, w: 0.999962}
+  m_LocalPosition: {x: 0, y: -0.78, z: 1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 1}
 --- !u!1001 &5204601433136553267
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2053,17 +2164,37 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.b
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.g
+      value: 0.12820399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1619569278895064942, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6320754
+      objectReference: {fileID: 0}
     - target: {fileID: 3758484809607423923, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_Name
       value: Brick
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2.8123891
+      objectReference: {fileID: 0}
+    - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.86
+      objectReference: {fileID: 0}
+    - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6.03
+      value: -6.0163
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.19
+      value: 3.93
       objectReference: {fileID: 0}
     - target: {fileID: 8741671083112104916, guid: 49b2aa5871357432ab1cf51ad4d2a168, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2128,4 +2259,3 @@ SceneRoots:
   - {fileID: 409513122}
   - {fileID: 1590551238}
   - {fileID: 2088633600}
-  - {fileID: 448293278}
