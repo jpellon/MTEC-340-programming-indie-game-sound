@@ -16,13 +16,13 @@ public class ThirdPersonCamera : MonoBehaviour
    void Start()
 {
     yaw = target.eulerAngles.y;
-
-    Cursor.lockState = CursorLockMode.Locked;
-    Cursor.visible = false;
 }
 
     void LateUpdate()
     {
+        if (GameManager.Instance == null || !GameManager.Instance.IsGameStarted)
+            return;
+
         // Mouse input
         float mouseX = Input.GetAxis("Mouse X") * mouseSensitivity;
         float mouseY = Input.GetAxis("Mouse Y") * mouseSensitivity;

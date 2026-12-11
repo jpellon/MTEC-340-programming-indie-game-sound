@@ -7,7 +7,7 @@ public class EffectBubble : MonoBehaviour
 
     void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") && GameManager.Instance != null && GameManager.Instance.IsGameStarted)
         {
             bool collected = GameManager.Instance.AddEffect(effectType);
 

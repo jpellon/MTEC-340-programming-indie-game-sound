@@ -2,6 +2,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.Audio;
+using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour
 {
@@ -9,13 +11,26 @@ public class GameManager : MonoBehaviour
 
     [Header("Player Inventory")]
     public List<string> collectedEffects = new List<string>();
-
     private const int maxEffects = 5;
-
     private MusicalElement nearbyElement;
-    
+
     [Header("Interaction UI")]
-public GameObject interactionPrompt;
+    public GameObject interactionPrompt;
+
+    [Header("Home Screen")]
+    public GameObject homeScreen;
+    public bool gameStarted = false;
+    public bool IsGameStarted => gameStarted;
+
+    [Header("Pause Menu")]
+    public GameObject pauseMenuPanel;
+    public Slider masterVolumeSlider;
+
+    [Header("Audio Settings")]
+    public AudioMixer audioMixer;
+    private const string volumeParameter = "MasterVolume";
+
+    private bool isPaused = false;
 
     void Awake()
     {
@@ -26,58 +41,215 @@ public GameObject interactionPrompt;
         else
         {
             Destroy(gameObject);
+            return;
         }
 
-        // Create five empty inventory slots
+        collectedEffects.Clear();
+
         for (int i = 0; i < maxEffects; i++)
         {
             collectedEffects.Add(null);
         }
 
-        interactionPrompt.SetActive(false);
+        if (interactionPrompt != null)
+            interactionPrompt.SetActive(false);
+
+        gameStarted = false;
+        isPaused = false;
+
+        Time.timeScale = 0f;
+        AudioListener.pause = true;
+
+        if (homeScreen != null)
+            homeScreen.SetActive(true);
+
+        if (pauseMenuPanel != null)
+            pauseMenuPanel.SetActive(false);
+
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
     }
 
-    
-public bool AddEffect(string effectType)
-{
-    for (int i = 0; i < maxEffects; i++)
+    void Start()
     {
-        if (collectedEffects[i] == null)
+        if (masterVolumeSlider != null)
         {
-            collectedEffects[i] = effectType;
+            masterVolumeSlider.onValueChanged.AddListener(SetMasterVolume);
 
-            Debug.Log("Inventory slot " + (i + 1) + ": " + effectType);
-
-            return true;
+            if (audioMixer != null &&
+                audioMixer.GetFloat(volumeParameter, out float currentVolume))
+            {
+                float sliderValue = Mathf.Pow(10f, currentVolume / 20f);
+                masterVolumeSlider.SetValueWithoutNotify(sliderValue);
+            }
+            else
+            {
+                masterVolumeSlider.SetValueWithoutNotify(1f);
+            }
         }
     }
 
-    Debug.Log("Inventory is full!");
-    return false;
-}
-
-   public void SetNearbyElement(MusicalElement element)
-{
-    nearbyElement = element;
-
-    interactionPrompt.SetActive(true);
-}
-    public void RemoveNearbyElement(MusicalElement element)
-{
-    if (nearbyElement == element)
+    void Update()
     {
-        nearbyElement = null;
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            if (Input.GetKey(KeyCode.LeftShift) ||
+                Input.GetKey(KeyCode.RightShift))
+            {
+                RestartGame();
+            }
+            else
+            {
+                QuitGame();
+            }
 
-        interactionPrompt.SetActive(false);
+            return;
+        }
+
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            if (!gameStarted)
+            {
+                StartGame();
+            }
+            else
+            {
+                TogglePause();
+            }
+        }
     }
-}
+
+    public void StartGame()
+    {
+        if (gameStarted) return;
+
+        gameStarted = true;
+
+        if (homeScreen != null)
+            homeScreen.SetActive(false);
+
+        Time.timeScale = 1f;
+        AudioListener.pause = false;
+
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+    }
+
+    public void TogglePause()
+    {
+        if (!gameStarted) return;
+
+        if (isPaused)
+            ResumeGame();
+        else
+            PauseGame();
+    }
+
+    void PauseGame()
+    {
+        isPaused = true;
+
+        Time.timeScale = 0f;
+        AudioListener.pause = true;
+
+        if (pauseMenuPanel != null)
+            pauseMenuPanel.SetActive(true);
+
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+    }
+
+    void ResumeGame()
+    {
+        isPaused = false;
+
+        if (pauseMenuPanel != null)
+            pauseMenuPanel.SetActive(false);
+
+        Time.timeScale = 1f;
+        AudioListener.pause = false;
+
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+    }
+
+    public void SetMasterVolume(float sliderValue)
+    {
+        if (audioMixer == null) return;
+
+        float decibels = sliderValue <= 0.0001f
+            ? -80f
+            : Mathf.Log10(sliderValue) * 20f;
+
+        audioMixer.SetFloat(volumeParameter, decibels);
+    }
+
+    public void RestartGame()
+    {
+        Time.timeScale = 1f;
+        AudioListener.pause = false;
+
+        SceneManager.LoadScene(
+            SceneManager.GetActiveScene().buildIndex
+        );
+    }
+
+    void QuitGame()
+    {
+        Time.timeScale = 1f;
+        AudioListener.pause = false;
+
+        Application.Quit();
+
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#endif
+    }
+
+    public bool AddEffect(string effectType)
+    {
+        if (!gameStarted || isPaused) return false;
+
+        for (int i = 0; i < maxEffects; i++)
+        {
+            if (collectedEffects[i] == null)
+            {
+                collectedEffects[i] = effectType;
+                Debug.Log("Inventory slot " + (i + 1) + ": " + effectType);
+                return true;
+            }
+        }
+
+        Debug.Log("Inventory is full!");
+        return false;
+    }
+
+    public void SetNearbyElement(MusicalElement element)
+    {
+        if (!gameStarted || isPaused) return;
+
+        nearbyElement = element;
+
+        if (interactionPrompt != null)
+            interactionPrompt.SetActive(true);
+    }
+
+    public void RemoveNearbyElement(MusicalElement element)
+    {
+        if (nearbyElement == element)
+        {
+            nearbyElement = null;
+
+            if (interactionPrompt != null)
+                interactionPrompt.SetActive(false);
+        }
+    }
 
     public void UseEffect(int inventoryIndex)
     {
-        if (inventoryIndex < 0 || inventoryIndex >= maxEffects)
-        {
+        if (!gameStarted || isPaused ||
+            inventoryIndex < 0 || inventoryIndex >= maxEffects)
             return;
-        }
 
         if (collectedEffects[inventoryIndex] == null)
         {
@@ -94,31 +266,22 @@ public bool AddEffect(string effectType)
         string effectType = collectedEffects[inventoryIndex];
 
         nearbyElement.ApplyEffect(effectType);
-
-        // Empty the used slot without moving other effects
         collectedEffects[inventoryIndex] = null;
 
         Debug.Log(effectType + " used from slot " + (inventoryIndex + 1));
-
-        
     }
+
     public void UseSilence()
-{
-    if (nearbyElement == null)
     {
-        Debug.Log("You are not near a musical element.");
-        return;
-    }
+        if (!gameStarted || isPaused) return;
 
-    nearbyElement.ApplyEffect("Silence");
+        if (nearbyElement == null)
+        {
+            Debug.Log("You are not near a musical element.");
+            return;
+        }
 
-    Debug.Log("Silence applied!");
-}
-void Update()
-{
-    if (Input.GetKey(KeyCode.LeftShift) && Input.GetKeyDown(KeyCode.Escape))
-    {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        nearbyElement.ApplyEffect("Silence");
+        Debug.Log("Silence applied!");
     }
-}
 }

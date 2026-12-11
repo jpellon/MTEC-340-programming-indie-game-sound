@@ -22,6 +22,9 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
+        if (GameManager.Instance == null || !GameManager.Instance.IsGameStarted)
+            return;
+
         // Keyboard input
         float x = Input.GetAxis("Horizontal");
         float z = Input.GetAxis("Vertical");

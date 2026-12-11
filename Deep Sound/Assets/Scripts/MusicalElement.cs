@@ -16,6 +16,9 @@ public class MusicalElement : MonoBehaviour
 
     public void PlayRandomSound()
     {
+        if (audioVariations == null || audioVariations.Length == 0 || audioSource == null)
+            return;
+
         int randomIndex = Random.Range(0, audioVariations.Length);
 
         audioSource.clip = audioVariations[randomIndex];
@@ -24,7 +27,7 @@ public class MusicalElement : MonoBehaviour
 
     void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") && GameManager.Instance != null && GameManager.Instance.IsGameStarted)
         {
             GameManager.Instance.SetNearbyElement(this);
 
@@ -38,13 +41,16 @@ public class MusicalElement : MonoBehaviour
 
     void OnTriggerExit(Collider other)
     {
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") && GameManager.Instance != null)
         {
             GameManager.Instance.RemoveNearbyElement(this);
         }
     }
 public void ApplyEffect(string effectType)
 {
+    if (GameManager.Instance == null || !GameManager.Instance.IsGameStarted)
+        return;
+
     if (effectType == "Silence")
     {
         audioSource.Stop();
