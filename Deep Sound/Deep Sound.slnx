@@ -1,6 +1,8 @@
 ﻿<Solution>
   <Project Path="SteamAudioUnity.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="StylizedWaterFree.Editor.csproj" />
   <Project Path="SteamAudioUnityEditor.csproj" />
+  <Project Path="StylizedWaterFree.Runtime.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
 </Solution>

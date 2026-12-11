@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 136954fab77646a0a48eabef1e986834
+AssetOrigin:
+  serializedVersion: 1
+  productId: 433534
+  packageName: "Stylized Tropical Water \u2013 Free (URP)"
+  packageVersion: 1.0.1
+  assetPath: Assets/StylizedWaterFree/Shaders/HLSL/WaterDepthNormals.hlsl
+  uploadId: 1073684

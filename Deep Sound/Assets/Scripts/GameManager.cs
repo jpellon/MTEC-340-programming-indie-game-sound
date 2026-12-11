@@ -1,6 +1,7 @@
 
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
@@ -112,5 +113,12 @@ public bool AddEffect(string effectType)
     nearbyElement.ApplyEffect("Silence");
 
     Debug.Log("Silence applied!");
+}
+void Update()
+{
+    if (Input.GetKey(KeyCode.LeftShift) && Input.GetKeyDown(KeyCode.Escape))
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    }
 }
 }
